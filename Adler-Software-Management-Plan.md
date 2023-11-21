@@ -1,10 +1,10 @@
-Adler Work Package Management Plan
+## Adler Work Package Management Plan
 
 Adler is split up into two components. The Lasair infrastructure and an analysis tools python package that will be imported by Adler. All software will be open-source.  
 
 We discuss the software management plan for each component separately. We will conform to the publication standards and requirements set by LSST:UK and the Lasair+Adler team. We expect that the Adler project will have AAS Journals and Journal of Open Software (JOSS)  papers summarising the features and capabilities of Adler.
 
-Adler Analysis Tools Python Package
+## Adler Analysis Tools Python Package
  
 All the software for the analysis tools python package that will drive Adler will be publicly available in a Github repository (https://github.com/lsst-uk/adler),  and we will follow the best practices for python software development. A suitable open-source license will be incorporated within the repository.
 
@@ -23,7 +23,7 @@ User testing will be performed on linux, mac, and on the Rubin Science Platform 
 
 Github issues will be used to track bug reports, development tasks, and feature and user support requests.
  
-Lasair Components 
+## Lasair Components 
 
 It is expected that Adler will likely be a service within Lasair, the LSST:UK alert broker. It is expected that the Lasair Adler components will be a combination of databases and python code. All Adler infrastructure components developed will conform to the Lasair software management plan and best practices for documentation and software development. Code developed for the Lasair that enables Adler will be stored in the Lasair github repository (https://github.com/lsst-uk/lasair). Any changes or additions to the Lasair codebase will be done through  a pull request in the Lasair repository and will not be merged until a Lasair core software developer has reviewed the pull request and approved it for merging into the main branch. Unit tests and documentation will also be created as needed, conforming to the Lasair standards.
 
